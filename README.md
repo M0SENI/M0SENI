@@ -44,8 +44,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nginx" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gunicorn" height="40"/>
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ubuntu" height="40"/>
