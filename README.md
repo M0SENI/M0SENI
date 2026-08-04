@@ -42,13 +42,9 @@
   <!-- DevOps & Cloud -->
   <img src="https://skillicons.dev/icons?i=docker" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40"/>
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=nginx" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=gunicorn" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40"/>
   <img width="12" />
