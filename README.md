@@ -6,7 +6,9 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=fastapi" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=JWT" height="40"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=express" height="40"/>
   <img width="12" />
 
   <!-- Frontend -->
@@ -18,7 +20,13 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=bootstrap" height="40"/>
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="40"/>
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=react" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=jquery" height="40"/>
   <img width="12" />
 
   <!-- Database -->
@@ -30,13 +38,17 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=redis" height="40"/>
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=elasticsearch" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq" height="40"/>
+  <img width="12" />
 
   <!-- DevOps & Cloud -->
   <img src="https://skillicons.dev/icons?i=docker" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=kubernetes" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=Pyrogram" height="40"/>
+  <img src="https://skillicons.dev/icons?i=aws" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nginx" height="40"/>
   <img width="12" />
@@ -46,6 +58,12 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=bash" height="40"/>
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=terraform" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=prometheus" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=grafana" height="40"/>
+  <img width="12" />
 
   <!-- Tools -->
   <img src="https://skillicons.dev/icons?i=git" height="40"/>
@@ -54,9 +72,21 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=githubactions" height="40"/>
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=gitlab" height="40"/>
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=N8N" height="40"/>
+  <img src="https://skillicons.dev/icons?i=pycharm" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=postman" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=npm" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vite" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=webpack" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=figma" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=markdown" height="40"/>
 </div>
