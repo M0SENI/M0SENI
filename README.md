@@ -6,7 +6,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=fastapi" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40"/>
+  <img src="https://skillicons.dev/icons?i=JWT" height="40"/>
   <img width="12" />
 
   <!-- Frontend -->
@@ -28,8 +28,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=sqlite" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40"/>
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=redis" height="40"/>
   <img width="12" />
 
@@ -38,7 +36,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=kubernetes" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40"/>
+  <img src="https://skillicons.dev/icons?i=Pyrogram" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nginx" height="40"/>
   <img width="12" />
@@ -58,7 +56,7 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pycharm" height="40"/>
+  <img src="https://skillicons.dev/icons?i=N8N" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=postman" height="40"/>
 </div>
