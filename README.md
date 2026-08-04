@@ -43,8 +43,4 @@
   <img src="https://skillicons.dev/icons?i=pycharm" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=postman" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=md" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40"/>
 </div>
