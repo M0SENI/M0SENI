@@ -1,10 +1,16 @@
 <div align="left">
-  <!-- Python & Django Core -->
+  <!-- Backend -->
   <img src="https://skillicons.dev/icons?i=python" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=django" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=fastapi" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=php" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=pyrogram" height="40"/>
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=jwt" height="40"/>
   <img width="12" />
 
   <!-- Frontend -->
@@ -18,57 +24,17 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=tailwind" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jquery" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=htmx" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=alpinejs" height="40"/>
-  <img width="12" />
 
-  <!-- Database -->
+  <!-- Database & Cache -->
   <img src="https://skillicons.dev/icons?i=postgres" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=redis" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rabbitmq" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=elasticsearch" height="40"/>
-  <img width="12" />
 
-  <!-- DevOps & Cloud -->
+  <!-- DevOps & Tools -->
   <img src="https://skillicons.dev/icons?i=docker" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nginx" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40"/>
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ubuntu" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=grafana" height="40"/>
-  <img width="12" />
-
-  <!-- Tools -->
   <img src="https://skillicons.dev/icons?i=git" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pycharm" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=selenium" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=regex" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=markdown" height="40"/>
 </div>
