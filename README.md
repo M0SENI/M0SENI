@@ -8,10 +8,10 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=php" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pyrogram" height="40"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jwt" height="40"/>
-  <img width="12" />
+<img src="https://img.shields.io/badge/Pyrogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" height="40"/>
+<img width="12" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="40"/>
+<img width="12" />
 
   <!-- Frontend -->
   <img src="https://skillicons.dev/icons?i=html" height="40"/>
